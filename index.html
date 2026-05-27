@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ME Telecom - Internet fibra óptica especializada para MEI e pequenas empresas em Juazeiro-BA. Conexão estável, suporte técnico e planos sob medida para o seu negócio.">
+    <meta name="robots" content="index, follow">
+    <title>ME Telecom | Internet Fibra Óptica para MEI e Empresas em Juazeiro-BA</title>
+    <style>
+        :root {
+            --azul-escuro: #0a2a4a;
+            --azul-medio: #0d3b66;
+            --azul-destaque: #1a6fb5;
+            --azul-claro: #e8f4fd;
+            --laranja: #f47920;
+            --laranja-hover: #e06810;
+            --branco: #ffffff;
+            --cinza-claro: #f7f9fc;
+            --cinza-medio: #e0e5ea;
+            --cinza-texto: #4a5568;
+            --cinza-escuro: #2d3748;
+            --sombra: 0 4px 24px rgba(0, 0, 0, 0.08);
+            --sombra-hover: 0 8px 32px rgba(0, 0, 0, 0.14);
+            --borda-radius: 12px;
+            --transicao: 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            color: var(--cinza-escuro);
+            background: var(--branco);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ========== HEADER ========== */
+        .header-topo {
+            background: var(--azul-escuro);
+            color: var(--branco);
+            font-size: 0.875rem;
+            padding: 10px 0;
+            letter-spacing: 0.02em;
+        }
+        .header-topo .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .header-topo a {
+            color: #c8dff5;
+            text-decoration: none;
+            transition: var(--transicao);
+        }
+        .header-topo a:hover {
+            color: var(--branco);
+        }
+        .header-principal {
+            background: var(--branco);
+            padding: 16px 0;
+            border-bottom: 1px solid var(--cinza-medio);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 1px 6px rgba(0, 0, 0, 0.04);
+        }
+        .header-principal .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--azul-escuro);
+            letter-spacing: -0.02em;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .icone-logo {
+            width: 42px;
+            height: 42px;
+            background: var(--laranja);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--branco);
+            font-weight: 800;
+            font-size: 1.2rem;
+        }
+        .logo span {
+            color: var(--laranja);
+        }
+        .btn-header {
+            background: var(--laranja);
+            color: var(--branco);
+            padding: 10px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: var(--transicao);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+        }
+        .btn-header:hover {
+            background: var(--laranja-hover);
+            transform: translateY(-1px);
+            box-shadow: var(--sombra-hover);
+        }
+
+        /* ========== CONTAINER ========== */
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ========== HERO ========== */
+        .hero {
+            background: linear-gradient(160deg, #f0f6fc 0%, #e3edf7 30%, #dce8f4 60%, #f7f9fc 100%);
+            padding: 70px 0 60px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-texto h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--azul-escuro);
+            line-height: 1.25;
+            margin-bottom: 18px;
+            letter-spacing: -0.03em;
+        }
+        .hero-texto h1 span {
+            color: var(--laranja);
+        }
+        .hero-texto .subtitulo {
+            font-size: 1.1rem;
+            color: var(--cinza-texto);
+            margin-bottom: 28px;
+            max-width: 480px;
+        }
+        .badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+        .badge {
+            background: var(--branco);
+            border: 1px solid var(--cinza-medio);
+            padding: 8px 16px;
+            border-radius: 24px;
+            font-size: 0.85rem;
+            color: var(--azul-medio);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .btn-hero {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--laranja);
+            color: var(--branco);
+            padding: 14px 32px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.05rem;
+            transition: var(--transicao);
+            box-shadow: 0 4px 16px rgba(244, 121, 32, 0.3);
+        }
+        .btn-hero:hover {
+            background: var(--laranja-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 28px rgba(244, 121, 32, 0.4);
+        }
+        .hero-imagem .placeholder-img {
+            width: 100%;
+            max-width: 480px;
+            aspect-ratio: 4/3;
+            background: linear-gradient(135deg, #dce8f4 0%, #c4d9ed 40%, #b8d0e8 100%);
+            border-radius: var(--borda-radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--sombra);
+        }
+        .placeholder-img .overlay-texto {
+            font-weight: 700;
+            font-size: 1.4rem;
+            color: var(--azul-escuro);
+            background: rgba(255, 255, 255, 0.7);
+            padding: 16px 24px;
+            border-radius: 8px;
+        }
+
+        /* ========== SEÇÕES ========== */
+        section {
+            padding: 64px 0;
+        }
+        .section-titulo {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        .section-titulo h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--azul-escuro);
+            margin-bottom: 8px;
+        }
+        .section-titulo .linha {
+            width: 50px;
+            height: 3px;
+            background: var(--laranja);
+            margin: 12px auto 0;
+            border-radius: 2px;
+        }
+        .section-titulo p {
+            color: var(--cinza-texto);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .bg-cinza {
+            background: var(--cinza-claro);
+        }
+
+        .sobre-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+        .placeholder-img-sobre {
+            width: 100%;
+            aspect-ratio: 4/3;
+            background: linear-gradient(135deg, #e8f0f8 0%, #d0dff0 100%);
+            border-radius: var(--borda-radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            box-shadow: var(--sombra);
+        }
+        .dados-empresa {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 20px;
+            background: var(--branco);
+            padding: 20px;
+            border-radius: var(--borda-radius);
+            box-shadow: var(--sombra);
+            border: 1px solid var(--cinza-medio);
+        }
+        .dados-empresa .dado {
+            font-size: 0.85rem;
+        }
+        .dados-empresa .dado strong {
+            display: block;
+            color: var(--azul-escuro);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        .servicos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+        }
+        .servico-card {
+            background: var(--branco);
+            border: 1px solid var(--cinza-medio);
+            border-radius: var(--borda-radius);
+            padding: 28px 24px;
+            transition: var(--transicao);
+            box-shadow: var(--sombra);
+            text-align: center;
+        }
+        .servico-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--sombra-hover);
+            border-color: var(--azul-destaque);
+        }
+        .servico-card .icone {
+            font-size: 2.5rem;
+            margin-bottom: 14px;
+        }
+        .servico-card h4 {
+            color: var(--azul-escuro);
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        .servico-card p {
+            color: var(--cinza-texto);
+            font-size: 0.9rem;
+        }
+
+        .planos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 28px;
+        }
+        .plano-card {
+            background: var(--branco);
+            border: 2px solid var(--cinza-medio);
+            border-radius: var(--borda-radius);
+            padding: 32px 24px;
+            text-align: center;
+            transition: var(--transicao);
+            box-shadow: var(--sombra);
+            position: relative;
+        }
+        .plano-card.destaque {
+            border-color: var(--laranja);
+            transform: scale(1.03);
+        }
+        .plano-card.destaque .selo {
+            position: absolute;
+            top: -14px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--laranja);
+            color: var(--branco);
+            padding: 5px 18px;
+            border-radius: 16px;
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+        .plano-card .velocidade {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--azul-destaque);
+            margin: 12px 0 4px;
+        }
+        .plano-card .preco {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--azul-escuro);
+            margin: 8px 0 16px;
+        }
+        .plano-card ul {
+            list-style: none;
+            text-align: left;
+            margin: 16px 0 24px;
+            color: var(--cinza-texto);
+            font-size: 0.9rem;
+        }
+        .plano-card ul li {
+            padding: 6px 0;
+            border-bottom: 1px solid var(--cinza-medio);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .plano-card ul li::before {
+            content: '✓';
+            color: #22c55e;
+            font-weight: 700;
+        }
+        .btn-plano, .btn-plano-outline {
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: var(--transicao);
+        }
+        .btn-plano {
+            background: var(--laranja);
+            color: var(--branco);
+        }
+        .btn-plano:hover {
+            background: var(--laranja-hover);
+        }
+        .btn-plano-outline {
+            border: 2px solid var(--azul-destaque);
+            color: var(--azul-destaque);
+        }
+        .btn-plano-outline:hover {
+            background: var(--azul-destaque);
+            color: var(--branco);
+        }
+
+        .diferenciais-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 28px;
+        }
+        .diferencial-item {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+            background: var(--branco);
+            padding: 24px;
+            border-radius: var(--borda-radius);
+            box-shadow: var(--sombra);
+            border: 1px solid var(--cinza-medio);
+        }
+        .diferencial-item .num {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--laranja);
+            min-width: 48px;
+        }
+
+        .faq-lista {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+        .faq-item {
+            background: var(--branco);
+            border: 1px solid var(--cinza-medio);
+            border-radius: var(--borda-radius);
+            margin-bottom: 12px;
+            overflow: hidden;
+        }
+        .faq-item summary {
+            padding: 18px 24px;
+            font-weight: 600;
+            color: var(--azul-escuro);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-item summary::after {
+            content: '+';
+            font-size: 1.4rem;
+            color: var(--laranja);
+        }
+        .faq-item[open] summary::after {
+            content: '−';
+        }
+        .faq-item .faq-resposta {
+            padding: 0 24px 20px;
+            color: var(--cinza-texto);
+        }
+
+        .contato-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .contato-form input, .contato-form textarea, .contato-form select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--cinza-medio);
+            border-radius: 8px;
+            margin-bottom: 14px;
+            font-family: inherit;
+        }
+        .contato-form button {
+            width: 100%;
+            background: var(--laranja);
+            color: white;
+            padding: 13px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        footer {
+            background: var(--azul-escuro);
+            color: #c8dff5;
+            padding: 40px 0 24px;
+            font-size: 0.9rem;
+        }
+        footer .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 32px;
+        }
+        footer h4 {
+            color: white;
+            margin-bottom: 12px;
+        }
+        footer a {
+            color: #a0c8e8;
+            text-decoration: none;
+        }
+        footer a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+        .footer-links {
+            list-style: none;
+        }
+        .footer-links li {
+            margin-bottom: 6px;
+        }
+        .footer-bottom {
+            border-top: 1px solid #2a5070;
+            margin-top: 28px;
+            padding-top: 18px;
+            text-align: center;
+            grid-column: 1 / -1;
+            font-size: 0.8rem;
+            color: #8ab0cc;
+        }
+
+        @media (max-width: 900px) {
+            .hero .container, .sobre-grid, .contato-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero-texto h1 {
+                font-size: 1.9rem;
+            }
+            .plano-card.destaque {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header-topo">
+        <div class="container">
+            <span>📞 <a href="tel:+5587988363209">(87) 98836-3209</a> | <a href="https://wa.me/5587988363209">WhatsApp</a></span>
+            <span>📧 hernandes@jhmais.com.br | 🕐 Seg a Sex — 08h às 18h</span>
+        </div>
+    </div>
+    <header class="header-principal">
+        <div class="container">
+            <a href="#" class="logo">
+                <div class="icone-logo">ME</div> ME <span>Telecom</span>
+            </a>
+            <a href="#contato" class="btn-header">💬 Falar com a Equipe</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-texto">
+                <h1>Internet <span>fibra óptica</span> especializada para MEI e pequenas empresas</h1>
+                <p class="subtitulo">Conexão estável, suporte dedicado e planos sob medida em Juazeiro-BA.</p>
+                <div class="badges">
+                    <span class="badge">✅ CNPJ 27.147.548/0001-15</span>
+                    <span class="badge">📡 Fibra Óptica</span>
+                    <span class="badge">🏢 Atendimento Empresarial</span>
+                </div>
+                <a href="#contato" class="btn-hero">🚀 Solicitar Proposta</a>
+            </div>
+            <div class="hero-imagem">
+                <div class="placeholder-img"><span class="overlay-texto">🌐 Internet Fibra para seu Negócio</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre">
+        <div class="container">
+            <div class="section-titulo"><h2>Sobre a ME Telecom</h2><div class="linha"></div></div>
+            <div class="sobre-grid">
+                <div class="placeholder-img-sobre">🏢📡</div>
+                <div>
+                    <h3 style="color:var(--azul-escuro);">Conectividade com seriedade desde 2017</h3>
+                    <p>A ME Telecom Serviços de Internet LTDA atua há mais de 9 anos oferecendo internet fibra óptica para MEIs e empresas em Juazeiro-BA.</p>
+                    <div class="dados-empresa">
+                        <div class="dado"><strong>CNPJ</strong>27.147.548/0001-15</div>
+                        <div class="dado"><strong>Fundação</strong>17/02/2017</div>
+                        <div class="dado"><strong>Atividade</strong>SCM 61.10-8-03</div>
+                        <div class="dado"><strong>Endereço</strong>Av. Américo Tanury, 3, Juazeiro-BA</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-cinza" id="servicos">
+        <div class="container">
+            <div class="section-titulo"><h2>Soluções para MEI e Pequenas Empresas</h2><div class="linha"></div></div>
+            <div class="servicos-grid">
+                <div class="servico-card"><div class="icone">📶</div><h4>Fibra Dedicada</h4><p>Alta velocidade com IP fixo para o seu negócio.</p></div>
+                <div class="servico-card"><div class="icone">💼</div><h4>Plano MEI Digital</h4><p>Velocidade otimizada e valor acessível.</p></div>
+                <div class="servico-card"><div class="icone">🔒</div><h4>Link com IP Fixo</h4><p>Ideal para câmeras e sistemas remotos.</p></div>
+                <div class="servico-card"><div class="icone">🛡️</div><h4>Suporte Prioritário</h4><p>Atendimento ágil para não parar seu negócio.</p></div>
+                <div class="servico-card"><div class="icone">📋</div><h4>Consultoria de Conectividade</h4><p>Indicamos o melhor plano para sua operação.</p></div>
+                <div class="servico-card"><div class="icone">🏢</div><h4>PGMEI e Microempresas</h4><p>Planos escaláveis para quem fatura até R$ 360 mil/ano.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="planos">
+        <div class="container">
+            <div class="section-titulo"><h2>Planos de Internet Fibra</h2><div class="linha"></div></div>
+            <div class="planos-grid">
+                <div class="plano-card">
+                    <h4>Start MEI</h4>
+                    <div class="velocidade">300 Mega</div>
+                    <div class="preco">R$ 79,90<small>/mês</small></div>
+                    <ul><li>Fibra 300 Mbps</li><li>Wi-Fi incluso</li><li>Suporte WhatsApp</li></ul>
+                    <a href="#contato" class="btn-plano-outline">Contratar</a>
+                </div>
+                <div class="plano-card destaque">
+                    <span class="selo">🔥 MAIS VENDIDO</span>
+                    <h4>Business MEI</h4>
+                    <div class="velocidade">600 Mega</div>
+                    <div class="preco">R$ 119,90<small>/mês</small></div>
+                    <ul><li>Fibra 600 Mbps</li><li>Wi-Fi alto desempenho</li><li>Suporte prioritário</li><li>IP dinâmico</li></ul>
+                    <a href="#contato" class="btn-plano">Quero Este</a>
+                </div>
+                <div class="plano-card">
+                    <h4>Empresarial</h4>
+                    <div class="velocidade">1 Giga</div>
+                    <div class="preco">R$ 199,90<small>/mês</small></div>
+                    <ul><li>Fibra 1 Gbps</li><li>IP fixo incluso</li><li>Suporte 24h</li></ul>
+                    <a href="#contato" class="btn-plano-outline">Falar com Consultor</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-cinza" id="diferenciais">
+        <div class="container">
+            <div class="section-titulo"><h2>Por que escolher a ME Telecom?</h2><div class="linha"></div></div>
+            <div class="diferenciais-grid">
+                <div class="diferencial-item"><div class="num">01</div><div><h4>Atendimento Próximo</h4><p>Você fala direto com nossa equipe, sem robôs.</p></div></div>
+                <div class="diferencial-item"><div class="num">02</div><div><h4>Transparência Total</h4><p>Contrato claro, sem taxas escondidas.</p></div></div>
+                <div class="diferencial-item"><div class="num">03</div><div><h4>Infraestrutura de Ponta</h4><p>Rede 100% fibra óptica com estabilidade real.</p></div></div>
+                <div class="diferencial-item"><div class="num">04</div><div><h4>Suporte Local</h4><p>Equipe sediada em Juazeiro-BA.</p></div></div>
+                <div class="diferencial-item"><div class="num">05</div><div><h4>Foco no Empreendedor</h4><p>Planos pensados para MEIs.</p></div></div>
+                <div class="diferencial-item"><div class="num">06</div><div><h4>Tecnologia a seu Favor</h4><p>Atendimento via WhatsApp e assinatura digital.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="container">
+            <div class="section-titulo"><h2>Perguntas Frequentes</h2><div class="linha"></div></div>
+            <div class="faq-lista">
+                <details class="faq-item"><summary>Qual a cobertura de atendimento?</summary><div class="faq-resposta">Atendemos Juazeiro-BA e região. Consulte disponibilidade para seu endereço.</div></details>
+                <details class="faq-item"><summary>Preciso de CNPJ para contratar?</summary><div class="faq-resposta">Sim, planos empresariais exigem CNPJ ativo (MEI aceito).</div></details>
+                <details class="faq-item"><summary>Qual o prazo de instalação?</summary><div class="faq-resposta">Geralmente de 2 a 5 dias úteis após contratação.</div></details>
+                <details class="faq-item"><summary>Posso mudar de plano depois?</summary><div class="faq-resposta">Sim, upgrade sem multa a qualquer momento.</div></details>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <div class="container">
+            <div class="section-titulo"><h2>Fale com a ME Telecom</h2><div class="linha"></div></div>
+            <div class="contato-grid">
+                <div>
+                    <p>📞 <strong>(87) 98836-3209</strong></p>
+                    <p>📧 hernandes@jhmais.com.br</p>
+                    <p>📍 Av. Américo Tanury, 3, Alto do Alencar, Juazeiro-BA</p>
+                </div>
+                <form class="contato-form" onsubmit="alert('Obrigado! Retornaremos em breve.'); return false;">
+                    <input type="text" placeholder="Nome completo" required>
+                    <input type="tel" placeholder="WhatsApp" required>
+                    <select><option>Plano Start MEI</option><option>Plano Business MEI</option><option>Plano Empresarial</option></select>
+                    <button type="submit">📩 Solicitar Contato</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div><h4>ME Telecom</h4><p>CNPJ 27.147.548/0001-15<br>Fundação: 17/02/2017</p></div>
+            <div><h4>Links</h4><ul class="footer-links"><li><a href="#sobre">Sobre</a></li><li><a href="#planos">Planos</a></li><li><a href="#contato">Contato</a></li></ul></div>
+            <div><h4>Documentos</h4><ul class="footer-links"><li><a href="politica-privacidade.html">Política de Privacidade</a></li><li><a href="termos-uso.html">Termos de Uso</a></li></ul></div>
+            <div class="footer-bottom">© 2017–2026 ME Telecom Serviços de Internet LTDA. Todos os direitos reservados.</div>
+        </div>
+    </footer>
+</body>
+</html>
